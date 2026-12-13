@@ -104,6 +104,7 @@ typedef unsigned char Bool;
 #include <string.h>
 
 // SDK includes
+#include "pico.h"
 #include "boards/pico.h"
 #include "hardware/regs/addressmap.h"
 #include "hardware/regs/adc.h"

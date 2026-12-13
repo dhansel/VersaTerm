@@ -1,4 +1,4 @@
-cmake_minimum_required(VERSION 3.12)
+cmake_minimum_required(VERSION 3.13)
 include(lib/pico-sdk/external/pico_sdk_import.cmake)
 
 project(VersaTerm C CXX ASM)
